@@ -1,4 +1,4 @@
-FROM ghcr.io/manics/jupyter-desktop-mate:latest@sha256:5831f8f114d466f1bf49ba549d9ebcf96277b4a26af8fe5a628f8d586be261d7
+FROM ghcr.io/manics/jupyter-desktop-mate:latest@sha256:fedecc2bdf4b83c5bf4c28babda28d2e4a3efdf3961453656b6e764a9c5190e6
 
 USER root
 
